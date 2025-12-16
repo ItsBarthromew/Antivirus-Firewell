@@ -1,0 +1,4 @@
+MALWARE_SIGNATURES = {
+    "b40f5a5336ef314fd081d7b8e84ed126c62234434cbdb108585fb72e2b302e74": "Test File (Fake Malware)"
+}
+
